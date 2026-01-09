@@ -40,7 +40,7 @@ nav .menu a{
     text-decoration: none;
 }
 #banner{
-   background-image: url('/assets/hero-bg.png');
+   background-image: url('../assets/hero-bg.png');
    background-position: center;
    background-repeat: no-repeat;
    height: 674px;
@@ -211,6 +211,7 @@ nav .menu a{
   padding: 25px 0;
   color: #cfd8e3;
   font-size: 14px;
+  margin: 0 auto;
 }
 .footer-left {
   display: flex;
