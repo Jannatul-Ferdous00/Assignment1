@@ -217,7 +217,7 @@ nav .menu a{
     font-size: 16px;
     padding-bottom: 40px;
 }
-#about{
+#early{
     /* border: 1px solid red; */
     /* padding-top: 120px; */
     background-color:rgba(247, 246, 242, 1);
@@ -226,7 +226,7 @@ nav .menu a{
     max-width: 1360px;
     /* padding: 80px 40px; */
 }
-#about .about-container{
+#early .early-container{
     width: 79%;
     max-width: 1360px;
     margin: 0 auto;
