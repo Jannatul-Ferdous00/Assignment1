@@ -191,7 +191,7 @@ nav .menu a{
     align-items: center;
     gap: 60px;
     justify-content: space-between;
-    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.06);
+    /* box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.06); */
 }
 .solution-title{
     padding: 16px 0px;
@@ -219,12 +219,10 @@ nav .menu a{
 }
 #early{
     /* border: 1px solid red; */
-    /* padding-top: 120px; */
     background-color:rgba(247, 246, 242, 1);
     width: 85%;
     margin: 0px auto;
     max-width: 1360px;
-    /* padding: 80px 40px; */
 }
 #early .early-container{
     width: 79%;
