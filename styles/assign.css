@@ -223,6 +223,7 @@ nav .menu a{
     width: 85%;
     margin: 0px auto;
     max-width: 1360px;
+    border-radius: 12px;
 }
 #early .early-container{
     width: 79%;
